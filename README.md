@@ -24,4 +24,4 @@ Acknowledgements:
 Now [here](https://github.com/miau-watermelon/miausort/blob/main/Python/benchmarks.md). Keep in mind that Python isn't the most reliable, even if I tried to mitigate this by taking medians and disabling the garbage collector.
 
 # Java
-Miau Sort's O(sqrt n) strategy has now been ported to Java! JMH Benchmarks [here](https://github.com/miau-watermelon/miausort/blob/main/Java/benchmarks.md).
+Miau Sort's O(sqrt n) strategy has now been ported to Java! JMH Benchmarks [here](https://github.com/miau-watermelon/miausort/blob/main/Java/benchmark.md).
